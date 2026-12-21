@@ -1,0 +1,24 @@
+[package]
+name = "monometer-pricing"
+version = "0.0.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Shared dated (point-in-time) pricing table for the monometer ecosystem (daemon, analytics, reader). DB-backed with an embedded JSON baseline as seed."
+
+[lib]
+name = "monometer_pricing"
+path = "src/lib.rs"
+
+[dependencies]
+libsql = { version = "0.10", default-features = false, features = ["core"], optional = true }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1"
+tracing = "0.1"
+
+[features]
+default = ["database"]
+database = ["dep:libsql"]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt"] }

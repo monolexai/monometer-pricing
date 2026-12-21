@@ -1,0 +1,23 @@
+{
+  "name": "monometer-pricing",
+  "kind": "dataset",
+  "version": "2026-11-19T05-00-00Z",
+  "repo": "monolexai/monometer-pricing",
+  "description": "Monometer pricing catalog (rates + match order). Content, not a binary.",
+  "category": "dataset",
+  "pairs_with": "monometer",
+  "dataset": {
+    "file": "monometer-pricing.tar.gz",
+    "format": "tar.gz",
+    "entrypoint": "catalog",
+    "data_version": "2026-11-19T05-00-00Z",
+    "schema_version": "monometer.pricing-catalog.v1",
+    "files": {
+      "catalog": {
+        "path": "pricing.json",
+        "media_type": "application/json",
+        "role": "pricing-catalog"
+      }
+    }
+  }
+}
