@@ -1,7 +1,8 @@
 # Monometer pricing
 
-Look up the price of a model on a given date. OX uses the embedded
-[pricing catalog](pricing.json) without a database.
+Look up the price of a model on a given date.
+[Monometer](https://docs.monolex.ai/ai-clis/monometer) counts what your AI
+sessions cost with the embedded [pricing catalog](pricing.json).
 
 ```sh
 cargo build --locked --no-default-features
